@@ -19,8 +19,21 @@ Public notebooks mostly fine-tune ResNet/VGG at 224px with basic flips. Beat tha
 
 ## Results (held-out test split)
 <!-- RESULTS -->
-_not run yet_
+| run | model | test metrics |
+|---|---|---|
+| baseline | resnet50.a1_in1k | auc=0.9791, accuracy=0.9313, macro_f1=0.9310, balanced_accuracy=0.9326, sensitivity=0.9467, specificity=0.9185 |
+| **ours** | convnext_small.fb_in22k_ft_in1k | auc=0.9766, accuracy=0.8970, macro_f1=0.8966, balanced_accuracy=0.8993, sensitivity=0.9244, specificity=0.8741 |
+
+![confusion.png](results/01_skin_cancer/confusion.png)
+![roc.png](results/01_skin_cancer/roc.png)
+![curves.png](results/01_skin_cancer/curves.png)
+![gradcam.png](results/01_skin_cancer/gradcam.png)
 <!-- /RESULTS -->
+
+<!-- NOTES -->
+### Notes on these results
+Test set: 495 images (the official `test` folder), single fold, same split for both models. **The ResNet50 baseline scored higher than ConvNeXt here (93.1% vs 89.7% accuracy, AUC 0.979 vs 0.977), so this project does not beat its baseline.** The ConvNeXt run stopped early at epoch 23. An earlier run that scanned the dataset folder twice (990 test images, duplicates leaking into training) gave inflated scores and was discarded. Sensitivity is the figure that matters most for cancer screening: 94.7% for the baseline, 92.4% for ConvNeXt. With 495 test images, a gap of a few points is within noise.
+<!-- /NOTES -->
 
 ## Reproduce
 1. Click the Colab badge, choose a GPU runtime, run all cells (about 20-60 min depending on the project).

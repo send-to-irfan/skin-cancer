@@ -1,0 +1,117 @@
+{
+  "history": [
+    [
+      {
+        "epoch": 1,
+        "train_loss": 0.5580580666013386,
+        "val_score": 0.7801592262394315
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.3466664557871611,
+        "val_score": 0.8797697903330053
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.27585423212984334,
+        "val_score": 0.8765661727133367
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.2503439523279667,
+        "val_score": 0.8946808510638298
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.20527620796600113,
+        "val_score": 0.8859259259259259
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.1843213677244342,
+        "val_score": 0.9127195338480906
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.14443606443541204,
+        "val_score": 0.9106116820435368
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.13226102978072088,
+        "val_score": 0.9245429938077051
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.11210475681430619,
+        "val_score": 0.9163854796247544
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.1043650995373078,
+        "val_score": 0.9185774911997895
+      }
+    ]
+  ],
+  "name": "01_skin_cancer_baseline",
+  "task": "classification",
+  "classes": [
+    "benign",
+    "malignant"
+  ],
+  "model": "resnet50.a1_in1k",
+  "img_size": 384,
+  "folds": 1,
+  "val_best": [
+    0.9245429938077051
+  ],
+  "n_train_val": 2802,
+  "n_test": 495,
+  "test": {
+    "accuracy": 0.9313131313131313,
+    "balanced_accuracy": 0.9325925925925926,
+    "macro_f1": 0.9309680065627564,
+    "kappa": 0.8619926199261992,
+    "n": 495,
+    "auc": 0.979127572016461,
+    "sensitivity": 0.9466666666666667,
+    "specificity": 0.9185185185185185,
+    "confusion_matrix": [
+      [
+        248,
+        22
+      ],
+      [
+        12,
+        213
+      ]
+    ],
+    "report": {
+      "benign": {
+        "precision": 0.9538461538461539,
+        "recall": 0.9185185185185185,
+        "f1-score": 0.9358490566037736,
+        "support": 270.0
+      },
+      "malignant": {
+        "precision": 0.9063829787234042,
+        "recall": 0.9466666666666667,
+        "f1-score": 0.9260869565217391,
+        "support": 225.0
+      },
+      "accuracy": 0.9313131313131313,
+      "macro avg": {
+        "precision": 0.9301145662847791,
+        "recall": 0.9325925925925926,
+        "f1-score": 0.9309680065627564,
+        "support": 495.0
+      },
+      "weighted avg": {
+        "precision": 0.9322719833358131,
+        "recall": 0.9313131313131313,
+        "f1-score": 0.9314117383846671,
+        "support": 495.0
+      }
+    }
+  }
+}
