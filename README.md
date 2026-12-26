@@ -1,6 +1,6 @@
 # Skin Cancer Detection (Benign vs Malignant)
 
-[![Open in Colab]( https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/send-to-irfan/maia-skin-cancer/blob/main/notebooks/train_colab.ipynb)
+[![Open in Colab]( https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/send-to-irfan/skin-cancer/blob/main/notebooks/train_colab.ipynb)
 
 **Modality:** Dermoscopy
 **Dataset:** [fanconic/skin-cancer-malignant-vs-benign](https://www.kaggle.com/datasets/fanconic/skin-cancer-malignant-vs-benign)
